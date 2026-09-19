@@ -1,0 +1,6 @@
+#BITACORA SEIS
+## SEXTA CLASE
+
+---
+
+## ¿QUE VIMOS?
